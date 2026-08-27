@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/bootstrap.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+  <link rel="stylesheet" href="./css/style.css">
+
+
+  <title>BOOTSTRAP</title>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark mydark">
+    <div class="container">
+      <a class="navbar-brand" href="#">BOOTSTRAP TEMPLATE</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="#carouselExampleControls">Home <span class="sr-only">(current)</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact us</a>
+          </li>
+        <!--  <li class="nav-item">
+            <a class="nav-link" href="#">Blog</a>
+          </li>  -->
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Service</a>
+          </li>
+
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- COROUSEL START-->
+
+  <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+
+        <div class="c-item" style="background: url('mt.webp');">
+
+          <div class="overlay">
+            <div class="container">
+
+
+
+              <div class="content">
+                <h1>WELCOME TO BS TEMPLATE</h1>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio quos quas atque, dolor inventore
+                  minima et, recusandae magni, maxime quo quam quaerat aut asperiores illo sit. Distinctio laboriosam
+                  consectetur nulla!
+                </p>
+                <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+        <!--  <img src="mt.webp" class="d-block w-100" alt="...">  -->
+      </div>
+
+
+      <div class="carousel-item">
+
+        <div class="c-item" style="background: url('mt2.jpg');">
+
+          <div class="overlay">
+            <div class="container">
+
+
+
+              <div class="content">
+                <h1>WELCOME TO BS TEMPLATE</h1>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio quos quas atque, dolor inventore
+                  minima et, recusandae magni, maxime quo quam quaerat aut asperiores illo sit. Distinctio laboriosam
+                  consectetur nulla!
+                </p>
+                <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+
+
+        <!--  <img src="mt2.jpg" class="d-block w-100" alt="...">  -->
+      </div>
+
+
+
+      <div class="carousel-item">
+
+        <div class="c-item" style="background: url('mt3.jpg');">
+
+          <div class="overlay">
+            <div class="container">
+
+
+
+              <div class="content">
+                <h1>WELCOME TO BS TEMPLATE</h1>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio quos quas atque, dolor inventore
+                  minima et, recusandae magni, maxime quo quam quaerat aut asperiores illo sit. Distinctio laboriosam
+                  consectetur nulla!
+                </p>
+                <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--  <img src="mt3.jpg" class="d-block w-100" alt="...">  -->
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-target="#carouselExampleControls" data-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="sr-only">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-target="#carouselExampleControls" data-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="sr-only">Next</span>
+    </button>
+  </div>
+
+
+
+
+  <section class="how-it-works">
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-3">
+          <div class="_card">
+            <div class="icon">
+              <span class="material-symbols-outlined">language</span>
+            </div>
+            <h4>Responsive</h4>
+            <p>
+              The Template Is Responsive on All Devices.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="_card">
+            <div class="icon">
+              <span class="material-symbols-outlined">rocket_launch</span>
+            </div>
+            <h4>Perfomance</h4>
+            <p>
+              The Template Is Responsive on All Devices.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="col-md-3">
+          <div class="_card">
+            <div class="icon">
+              <span class="material-symbols-outlined">phone_enabled</span>
+            </div>
+            <h4>Suppor 24/7</h4>
+            <p>
+              The Template Is Responsive on All Devices.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="_card">
+            <div class="icon">
+              <span class="material-symbols-outlined">License</span>
+            </div>
+            <h4>Award Winning</h4>
+            <p>
+              The Template Is Responsive on All Devices.
+            </p>
+          </div>
+        </div>
+
+        <div class="clearfix"></div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <div class="margin"></div>
+
+
+  <section id="about">
+    <div class="container">
+
+      <div class="row">
+
+        <div class="col-md-6">
+          <h1>About Us</h1>
+          <div class="margin"></div>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis consectetur nobis iste voluptas
+            inventore blanditiis consequuntur voluptates perspiciatis, sunt dignissimos quo officia vel libero doloribus
+            facere! Eius voluptatibus ipsum atque.
+          </p>
+          <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+
+        </div>
+
+        <div class="col-md-6">
+          <img src="mt4.jpg" class="w-100 " alt="">
+
+        </div>
+
+
+        <div class="clearfix"></div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <div class="margin"></div>
+
+
+  <section class="services" id="services">
+
+    <div class="container">
+
+      <div class="row">
+      
+
+        <div class="col-md-4">
+          <div class="_card">
+        <span class="material-symbols-outlined">language</span>
+        <h4> WEB DEVELOPMENT</h4>
+          <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+
+          </div>
+           </div>
+
+        <div class="col-md-4">
+      <div class="_card">
+                  
+              <span class="material-symbols-outlined">android</span>
+              <h4> APP DEVELOPMENT</h4>
+          <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+ 
+        </div>
+        </div>
+
+        <div class="col-md-4">
+      <div class="_card">
+            
+          <span class="material-symbols-outlined">bar_chart</span>
+          <h4>GRAPHIC DESIGNING </h4>
+          <button class="my-btn">Read More <span class="material-symbols-outlined">double_arrow</span></button>
+        
+        </div>     
+        </div>
+
+        <div class="clearfix"></div>
+
+
+      </div>
+      </div>
+
+  </section>
+
+  <div class="margin"></div>
+
+
+  <section class="contact" id="contact">
+
+    <div class="container">
+
+      <form method="post">
+
+      <div class="row">
+
+        <div class="col-md-6">
+          <h3>Contact Us</h3>
+          <div class="margin"></div>
+          <div class="row">
+            
+          <div class="col-md-6">
+            <div class="form-group">
+              <input type="text" name="fname" class="form-group" placeholder="First Name" required value="">
+            </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="form-group">
+              <input type="text" name="lname" class="form-group" placeholder="Last Name" required value="">
+            </div>
+            </div>
+
+            <div class="col-md-12">
+             <div class="form-group">
+              <input type="email" name="mail" class="form-group" placeholder="Example@gmail.com"required value="">
+            </div>
+            </div>
+
+            <div class="col-md-12">
+             <div class="form-group">
+              <textarea name="message" class="form-group" placeholder="Type Your Message"></textarea>
+            </div>
+            
+             <div class="form-group">
+               
+            <input type="submit" name="submit" value="Send Message" class="my-btn">
+            </div>
+            </div>
+
+            <div class="clearfix"></div>
+
+          </div>
+        </div>
+
+        
+
+        <div class="col-md-6">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52898849.513961665!2d-161.78366597344012!3d35.97901486117751!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2s!4v1784457432007!5m2!1sen!2s" width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+
+        <div class="clearfix"></div>
+
+
+      </div>
+      </form>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <p>
+            All Rihts Reserved &copy; 2026 | Written By AHMAD NINI
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- COROUSEL end-->
+</body>
+
+</html>
+
+<script src="./js/jquery.js"></script>
+<script src="./js/popper.min.js"></script>
+<script src="./js/bootstrap.js"></script>
+
+<script>
+  $("a[href^='#']").click(function(e) {
+	e.preventDefault();
+	
+	var position = $($(this).attr("href")).offset().top;
+
+	$("body, html").animate({
+		scrollTop: position
+	} /* speed */ );
+});
+</script>
