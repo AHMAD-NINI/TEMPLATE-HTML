@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+
+<body>
+    <header>
+
+        
+
+        <div class="container">
+            <div class="logo">
+                <h2>Template</h2>
+            </div>
+
+            <div class="menu">
+
+                <ul>
+                    <li> <a href="#">Home</a> </li>
+                    <li> <a href="#">About us</a> </li>
+                    <li> <a href="#">Contact us</a> </li>
+                    <li class="o-btn"><a href="#">Services</a> </li>
+
+                </ul>
+
+
+            </div>
+
+            <div class="clear"></div>
+
+
+        </div>
+    </header>
+
+    <section class="hero">
+
+        <div class="overlay">
+            <div class="container">
+                <h1>WELCOME TO TEMPLATE</h1>
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque rem harum, dolore quis vel odio
+                    culpa
+                    deleniti totam ipsum eveniet nostrum suscipit. Nemo vel quisquam molestiae fugiat quod et quae.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="my-grid">
+        <div class="container">
+
+            <div class="heading">
+                <h1>WELCOME TO TEMPLATE</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, consectetur molestias officiis
+                    provident necessitatibus dolores, harum ea illo soluta magni velit vel, ducimus earum aliquam.
+                    Fugiat molestiae corrupti mollitia repudiandae.
+                </p>
+
+            </div>
+
+            <div class="col33">
+                <div class="card">
+                    <span class="material-symbols-outlined">
+                        language
+                    </span>
+                    <h3>WEB DEVELEOPMENT</h3>
+                    <button class="btn">SEE MORE</button>
+
+
+
+                </div>
+            </div>
+
+            <div class="col33">
+                <div class="card">
+                    <span class="material-symbols-outlined">
+                        mobile_2
+                    </span>
+                    <h3>MOBILE APP DEVELEOPMENT</h3>
+                    <button class="btn">SEE MORE</button>
+
+                </div>
+            </div>
+
+            <div class="col33">
+                <div class="card">
+                    <span class="material-symbols-outlined">
+                        desktop_windows
+                    </span>
+                    <h3>SOFTWARE DEVELEOPMENT</h3>
+                    <button class="btn">SEE MORE</button>
+
+
+                </div>
+            </div>
+
+            <div class="clear">
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="call2action">
+        <div class="container">
+            <div class="offer">
+                <h1> Instrested in buying these products from us?</h1>
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sapiente nemo quam voluptate. Similique
+                    eveniet a minima! Officia nobis mollitia, aliquam molestias impedit id autem cum illo molestiae
+                    porro, voluptatum velit!
+                </p>
+                <button class="btn">SEE MORE</button>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+
+            <div class="">
+                <h1>Subscribe to News Letter</h1>
+            </div>
+            <form method="post">
+
+                <div class="col66">
+                    <div class="formfeild">
+                        <input type="text" name="email" class="feild" required placeholder="  Example@gmail.com   "
+                            value="">
+                    </div>
+                </div>
+
+
+                <div class="col33">
+                    <div class="formfeild">
+                        <input type="submit" name="submit" class="btn" value="Subscribe">
+                    </div>
+                </div>
+                <div class="clear">
+
+                </div>
+            </form>
+
+        </div>
+
+
+    </section>
+
+
+    <footer>
+        <div class="container">
+
+            <div class="col25">
+                <div class="inner">
+                    <h4>ABOUT US</h4>
+                    <p>
+                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Autem consequatur, pariatur voluptatem
+                        reiciendis delectus.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col25">
+                <div class="inner">
+                    <h4>USEFUL LINKS</h4>
+                    <ul class="fmenu">
+                        <li><a href="">HOME</a></li>
+                        <li><a href="">ABOUT US</a></li>
+                        <li><a href="">CONTACT US</a></li>
+                        <li><a href="">SERVICES</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col25">
+                <div class="inner">
+
+                    <h4>IMPORTANT LINKS</h4>
+                    <ul class="fmenu">
+                        <li><a href="">PRIVACY POLICY</a></li>
+                        <li><a href="">REFUND POLICY</a></li>
+                        <li><a href="">TERMS AND USE</a></li>
+                        <li><a href="">TERMS AND CONDITIONS</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="col25">
+                <div class="inner">
+
+                    <h4>REACH US</h4>
+                    <p>
+                        <span class="material-symbols-outlined"> phone_enabled </span> (+93) 31465798 <br>
+                        <span class="material-symbols-outlined">mail</span> info@example.com <br>
+                        <span class="material-symbols-outlined">distance</span> street no X, ABC town ,XYZ <br>
+                    </p>
+                    <div class="social-icons">
+                        <ul class="s-icons">
+
+                    <li><a href=""><span class="material-symbols-outlined">sms</span></a></li>
+                    <li><a href=""><span class="material-symbols-outlined">nest_protect</span></a></li>
+                    <li><a href=""><span class="material-symbols-outlined">token</span></a></li>
+                    <li><a href=""><span class="material-symbols-outlined">captive_portal</span></a></li>
+
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="clear"></div>
+            <hr>
+            <h4>
+                ALL RIGHTS RESERVED &copy; 2026 |DEVELOPED BY AHMAD NINI
+            </h4>
+
+        </div>
+
+    </footer>
+
+
+
+</body>
+
+</html>s
